@@ -1,0 +1,11 @@
+# Default reviewer
+* @bungatest
+
+# Backend
+/backend/ @bungatest
+
+# Frontend
+/frontend/ @bungatest
+
+# Database / migrations
+/backend/alembic/ @bungatest
